@@ -1,0 +1,5 @@
+*.dat
+*.net
+.DS_Store
+Thumbs.db
+*~
