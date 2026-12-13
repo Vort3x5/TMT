@@ -4,11 +4,11 @@
   <Grid=10,10,1>
   <DataSet=LAB1_DUT.dat>
   <DataDisplay=LAB1_DUT.dpl>
-  <OpenDisplay=1>
+  <OpenDisplay=0>
   <Script=LAB1_DUT.m>
   <RunScript=0>
   <showFrame=1>
-  <FrameText0=Referencyjna macierz S - DUT_2_S_Boniuk>
+  <FrameText0=Reference S-matrix DUT_2_S_Boniuk>
   <FrameText1=Drawn By: S. Boniuk>
   <FrameText2=>
   <FrameText3=>

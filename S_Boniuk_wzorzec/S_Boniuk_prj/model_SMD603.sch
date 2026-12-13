@@ -4,14 +4,14 @@
   <Grid=10,10,1>
   <DataSet=model_SMD603.dat>
   <DataDisplay=model_SMD603.dpl>
-  <OpenDisplay=1>
+  <OpenDisplay=0>
   <Script=model_SMD603.m>
   <RunScript=0>
   <showFrame=1>
-  <FrameText0=Lab1 TMT - S. Boniuk DUT_2 - SMD603 szeregowo>
+  <FrameText0=Lab1 TMT - S. Boniuk DUT_2 - SMD603 series>
   <FrameText1=Drawn By: S. Boniuk>
   <FrameText2=R=10 Ohm + C=1 pF, Ls=0.5 nH>
-  <FrameText3=Wzór footprintu NLP jak w przykładzie lab>
+  <FrameText3=NLP footprint like lab example>
 </Properties>
 <Symbol>
 </Symbol>
